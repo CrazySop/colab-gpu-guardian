@@ -1,8 +1,14 @@
 # colab-gpu-guardian
 
-**English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
+**English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)　·　**[Project overview ↗](https://crazysop.github.io/projects/colab-gpu-guardian/)**
 
-> **Joint participation.** ChatGPT, Grok Build, Devin, and Antigravity worked on this project together. The maintainer set the goals, reviewed the results, and decided what to keep. This is an independent project, not an official product of OpenAI, xAI, Cognition, or Google.
+`Source only` · Python · PowerShell · vLLM
+
+**Plan Colab usage with compute-unit limits, idle shutdown and working hours.**
+
+Compare the idle-stop and working-hours presets. Check actual charges with the provider; local limits are not a billing guarantee.
+
+[Example configuration](config/config.example.json)
 
 ![GPU Guardian overview: grab, heartbeat, cost guard, and release around a GPU](docs/images/colab-guardian-map.jpg)
 
@@ -67,7 +73,7 @@ Switch by editing `config/config.local.json` or by passing `-Preset <name>`:
 
 ```powershell
 # 1. Clone
-git clone https://github.com/xialuyu5-oss/colab-gpu-guardian.git
+git clone https://github.com/CrazySop/colab-gpu-guardian.git
 cd colab-gpu-guardian
 
 # 2. Local config. config.local.json is gitignored.
@@ -155,3 +161,7 @@ colab-gpu-guardian/
 ```powershell
 python -m unittest discover -s tests -v
 ```
+
+---
+
+> **Joint participation.** ChatGPT, Grok Build, Devin, and Antigravity worked on this project together. The maintainer set the goals, reviewed the results, and decided what to keep. This is an independent project, not an official product of OpenAI, xAI, Cognition, or Google.

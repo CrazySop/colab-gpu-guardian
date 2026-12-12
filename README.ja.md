@@ -1,8 +1,14 @@
 # colab-gpu-guardian
 
-[English](README.md) | [简体中文](README.zh-CN.md) | **日本語**
+[English](README.md) | [简体中文](README.zh-CN.md) | **日本語**　·　**[プロジェクト紹介 ↗](https://crazysop.github.io/projects/colab-gpu-guardian/?lang=ja)**
 
-> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+`ソースのみ` · Python · PowerShell · vLLM
+
+**計算ユニットの上限、アイドル停止、稼働時間帯で Colab の利用を管理します。**
+
+まずアイドル停止と時間帯指定の設定例を比較してください。実際の課金額はサービス側で確認してください。
+
+[設定例](config/config.example.json)
 
 ![GPU Guardian の概要。確保、心拍、費用ガード、解放](docs/images/colab-guardian-map.jpg)
 
@@ -67,7 +73,7 @@ flowchart TD
 
 ```powershell
 # 1. クローン
-git clone https://github.com/xialuyu5-oss/colab-gpu-guardian.git
+git clone https://github.com/CrazySop/colab-gpu-guardian.git
 cd colab-gpu-guardian
 
 # 2. ローカル設定。config.local.json は gitignore されます。
@@ -155,3 +161,7 @@ colab-gpu-guardian/
 ```powershell
 python -m unittest discover -s tests -v
 ```
+
+---
+
+> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。

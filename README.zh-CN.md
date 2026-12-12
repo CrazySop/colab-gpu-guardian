@@ -1,8 +1,14 @@
 # colab-gpu-guardian
 
-[English](README.md) | **简体中文** | [日本語](README.ja.md)
+[English](README.md) | **简体中文** | [日本語](README.ja.md)　·　**[项目展示页 ↗](https://crazysop.github.io/projects/colab-gpu-guardian/?lang=zh-CN)**
 
-> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
+`仅源码` · Python · PowerShell · vLLM
+
+**按计算单元预算、空闲时间和工作时段管理 Colab 使用。**
+
+先对比空闲停机和工作时段预设。实际费用以平台账单为准，本地策略不保证账单上限。
+
+[配置示例](config/config.example.json)
 
 ![GPU Guardian 总览：抢卡、心跳、费用熔断与释放](docs/images/colab-guardian-map.jpg)
 
@@ -70,7 +76,7 @@ flowchart TD
 ### 5 步启用
 ```powershell
 # 1. 克隆仓库
-git clone https://github.com/xialuyu5-oss/colab-gpu-guardian.git
+git clone https://github.com/CrazySop/colab-gpu-guardian.git
 cd colab-gpu-guardian
 
 # 2. 复制并按需修改本地配置（config.local.json 已被 .gitignore 忽略，不会误提交）
@@ -157,3 +163,7 @@ colab-gpu-guardian/
 ```powershell
 python -m unittest discover -s tests -v
 ```
+
+---
+
+> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
